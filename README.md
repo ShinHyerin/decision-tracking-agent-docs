@@ -24,8 +24,8 @@ v3 문서에 나오는 '1~5번 탭'은 위의 1~5번 문서를 뜻합니다.
 | 문서 | 내용 | 상태 |
 | --- | --- | --- |
 | [개발 착수 계획](docs/dev-plan.md) | 폴더 구조, 일차별 작업, 시험 방법, v3 규칙의 빈틈 | 승인 전 |
-| [정답표](docs/evaluation/answer-key.md) ([엑셀](docs/evaluation/answer-key.xlsx)) | 가상 회사의 직원, 회의, 결정과 채점 정답 | 초안 |
-| [정답표 검토 결과](docs/reviews/answer-key-review.md) | 외부 검토 의견의 타당성, 정답표에서 고칠 내용, 추가 테스트 | 승인 전. 정답표에는 아직 반영하지 않음 |
+| [정답표](docs/evaluation/answer-key.md) ([엑셀](docs/evaluation/answer-key.xlsx)) | 가상 회사의 직원, 회의, 결정, 질문 50개와 채점 정답 | 검토 의견 반영. 프로젝트 B는 아직 잠그기 전 |
+| [정답표 검토 결과](docs/reviews/answer-key-review.md) | 외부 검토 의견의 타당성, 정답표에서 고칠 내용, 추가 테스트 | 승인받아 정답표에 반영 |
 
 정답표의 프로젝트 B는 최종 평가용입니다. B의 내용에 맞춰 규칙이나 프롬프트를 조정하지 않습니다.
 
