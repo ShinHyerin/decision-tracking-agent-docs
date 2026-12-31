@@ -1,0 +1,16 @@
+# 키와 비밀값: 절대 올리지 않음
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+
+# 실제 이름과 메일이 있는 자료
+채점사례*.json
+
+# 편집기와 운영체제
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
