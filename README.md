@@ -25,6 +25,9 @@ v3 문서에 나오는 '1~5번 탭'은 위의 1~5번 문서를 뜻합니다.
 | --- | --- | --- |
 | [개발 착수 계획](docs/dev-plan.md) | 폴더 구조, 일차별 작업, 시험 방법, v3 규칙의 빈틈 | 승인 전 |
 | [정답표](docs/evaluation/answer-key.md) ([엑셀](docs/evaluation/answer-key.xlsx)) | 가상 회사의 직원, 회의, 결정, 질문 50개와 채점 정답 | 검토 의견 반영. 프로젝트 B는 아직 잠그기 전 |
+| [회의록 A](docs/evaluation/meetings-a.md), [회의록 B](docs/evaluation/meetings-b.md) | 가상 회의록 24개와 업무 문서 4개 | 정답표와 맞춤. B는 아직 잠그기 전 |
+| [정한 해석](docs/decisions.md) | v3의 빈틈을 어떻게 읽기로 했는지 | 계속 추가 |
+| [외부 검토 요청문](docs/reviews/review-request.md) | ChatGPT 같은 외부 AI에게 붙여 넣을 글 | 사용 중 |
 | [정답표 검토 결과](docs/reviews/answer-key-review.md) | 외부 검토 의견의 타당성, 정답표에서 고칠 내용, 추가 테스트 | 승인받아 정답표에 반영 |
 | [회의록과 평가 질문 개선안](docs/reviews/meeting-notes-and-questions-proposal.md) | MB10·MB12 회의록 개선안, 질문 수정안, 자동 채점 기준 | 승인받아 회의록 24개와 정답표에 반영 |
 
